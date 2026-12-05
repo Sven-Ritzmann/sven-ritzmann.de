@@ -1,12 +1,81 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
     <meta charset="utf-8">
+    <meta name="description" content="Personal website of Sven Ritzmann.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Test</title>
+    <title>sven-ritzmann.de</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #fafafa;
+            --text: #2b2b33;
+            --muted: #6f6d7b;
+            --accent: #6d4aff;
+            --border: #e3e1ea;
+        }
+
+        html { font-size: 19px; } 
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.75;
+        }
+
+        #wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 70px 24px 90px;
+        }
+
+        section { margin-bottom: 72px; }
+
+        h1 {
+            font-family: "Segoe UI", system-ui, sans-serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            color: var(--accent);
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 10px;
+        }
+
+        p { margin-bottom: 16px; font-size: 1.05rem; }
+
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .meta {
+            color: var(--muted);
+            font-size: 0.85rem;
+            margin-top: 56px;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Hallo Welt</h1>
-    <p>Diese Seite liegt auf GitHub Pages.</p>
+    <div id="wrapper">
+
+        <section>
+            <h1>about me</h1>
+
+            <p>Hi, I'm Sven. I work with software and data —
+               this page will grow more detailed as I keep writing.</p>
+
+            <p>My code lives on
+               <a href="https://github.com/Sven-Ritzmann">⇢ GitHub</a>,
+               and you can reach me via
+               <a href="mailto:mail@sven-ritzmann.de">⇢ email</a>.</p>
+        </section>
+
+        <p class="meta">
+            © 2026 Sven Ritzmann
+        </p>
+
+    </div>
 </body>
 </html>
