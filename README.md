@@ -1,3 +1,3 @@
 # sven-ritzmann.de
 
-Meine persönliche Website
+My Personal Website
